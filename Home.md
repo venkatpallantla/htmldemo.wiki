@@ -192,3 +192,32 @@ export class NgbdModalCustomclass {
   }
 
 }
+
+CSS
+.modal-dialog {
+   width : 90%;
+   max-width : 100%;
+    margin: 30px auto;
+}
+.ahelp{
+    text-decoration:underline; color :red; font-weight:bold; font-size:12px; display:block;
+    text-align:right;
+}
+.ahide{
+    text-decoration:underline; color :cornflowerblue; font-size:9px; text-align:right;display:block;
+}
+.validatemsg{
+    border:1px solid #e5e5e5; padding:8px; margin:3px;
+}
+.span{
+    display:block;
+}
+
+.px-2 {
+  padding-left: ($spacer-x * .5) !important;
+  padding-right: ($spacer-x * .5) !important;
+}
+.fontnormal{
+    font-size : 13px;
+    font-family:-apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
