@@ -1,223 +1,178 @@
-<ng-template #content let-c="close" let-d="dismiss" class="modalwidth" data-backdrop="static" >
-  <div class="modal-header">
-    <h6 class="modal-title">Review and Approve</h6>
-    <button type="button" class="close" aria-label="Close" (click)="d('Cross click')">
-      <span aria-hidden="true">&times;</span>
-    </button>
-  </div>
-  <div class="modal-body">
-      <div class="row col-md-12" >
-          <div class="form-group col-md-12">
-              <div class="col-md-11 float-left" style="text-align:left;">
-                  <h6>Review and Approve Payroll</h6>
-              </div>
-              <div class="col-md-1 float-left">
-                  <a href="#" class="ahelp">Help</a>
-                  <a href="#" class="ahide">Hide Help</a>
-              </div>
-          </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
 
-          <div class="row col-md-12 validatemsg">
-              <span class="clearfix  col-md-12 text-left float-left"  >validate message</span><br />
-              <span class="clearfix col-md-12 text-left float-left">validate message validate message validate message </span><br />
-              <span class="clearfix col-md-12 text-left float-left">validate message validate message validate message validate message</span> <br />
-          </div>
+<body>
+        <div class="d-flex justify-content-between col-lg-12">
+        <div class="d-flex-column col-lg-4">
+            <div class="col-lg-12 float-left text-left">
+                <label class="col-lg-6 float-left text-left">Pay Frequency</label>
+                <div class="col-lg-6 float-right text-right">
+                    <span class="text-right">Regular (semi Monthly)</span>
+                </div>
+            </div>
+            <div class="col-lg-12 float-left text-left bg-faded">
+                <label class="col-lg-6 float-left text-left">Check Date</label>
+                <div class="col-lg-6 float-right text-right">
+                    <span class="text-right">07/17/2017</span>
+                </div>
+            </div>
+            <div class="col-lg-12 float-left text-left">
+                <label class="col-lg-6 float-left text-left">Pay Period</label>
+                <div class="col-lg-6 float-right text-right">
+                    <span class="text-right">07/17/2017</span>
+                </div>
+            </div>
+            <div class="col-lg-12 float-left text-left bg-faded">
+                <label class="col-lg-6 float-left text-left">Status</label>
+                <div class="col-lg-6 float-right text-right">
+                    <span class="text-right">Saved</span>
+                </div>
+            </div>
+        </div>
+            <div class="d-flex-column col-lg-4">
+                <div class="col-lg-12 float-left text-left">
+                    <label class="col-lg-6 float-left text-left">Employee Paid</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">Regular pay frequency</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left bg-faded">
+                    <label class="col-lg-6 float-left text-left">Contractor Paid</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">0</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left">
+                    <label class="col-lg-6 float-left text-left">Total Personal in Payroll</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">72</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left bg-faded">
+                    <label class="col-lg-6 float-left text-left">Check Delivery Date</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">7/6/2017</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left">
+                    <label class="col-lg-6 float-left text-left">Direct Deposit Date</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">7/6/2017</span>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex-column col-lg-4">
+                <div class="col-lg-12 float-left text-left bg-faded">
+                    <label class="col-lg-6 float-left text-left">Total Regular checks</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">$0.00</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left">
+                    <label class="col-lg-6 float-left text-left">Total Net Pay Direct Deposit</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">0</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left bg-faded">
+                    <label class="col-lg-6 float-left text-left">Total Personal in Payroll</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">Regular pay frequency</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left">
+                    <label class="col-lg-6 float-left text-left">Check Dilevery Date </label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">07/17/2017</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left bg-faded">
+                    <label class="col-lg-6 float-left text-left">Direct Dilevery Date </label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">Regular pay frequency</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left">
+                    <label class="col-lg-6 float-left text-left">Total Personal in payroll</label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">Regular pay frequency</span>
+                    </div>
+                </div>
+                <div class="col-lg-12 float-left text-left bg-faded">
+                    <label class="col-lg-6 float-left text-left">Check Dilevery Date </label>
+                    <div class="col-lg-6 float-right text-right">
+                        <span class="text-right">Regular pay frequency</span>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-    
-              <div class="col-md-12 text-right" >
-                  <button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">View Labor Distribution Report</button>
-                  <button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">View Delivery Instructions</button>
-                  <button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">View Payroll Register</button>
-                  <button type="button" class="btn btn-secondary mx-2 btn-sm mt-2 mb-2">Print Page</button>
-              </div>
-        
+        <div class="form-group d-flex justify-content-end">
+            <button type="button" class="btn- btn-secondary mx-2 btn-sm mt-2 mb-2">Make Changes</button>
+            <button type="button" class="btn- btn-secondary mx-2 btn-sm mt-2 mb-2">Approve And submit</button>
+        </div>
+        <div class="d-flex justify-content-center form-group bg-faded">
+            <span><strong>Pay Detail Employees</strong></span>
+        </div>
+        <div class="form-group">
+            <table class="table table-striped">
+                <thead>
+                <tr>
+                    <th>#</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Username</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Mark</td>
+                    <td>Mark</td>
+                    <td>Otto</td>
+                    <td>@mdo</td>
+                </tr>
+                </tbody>
+            </table>
 
-          <div class="row col-md-12">
-              <div class="col-md-4">
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Pay Frequency</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="fontnormal" for="">Regular (Semi Monthly)</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left"  for="">Check Date</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">7/17/2017</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Pay Period</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">7/1/2017m - 7/14/2017</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Status</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">Saved</span>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-md-4">
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Employee Paid</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">72</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Contractors Paid</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">0</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Total Persoanl in Payroll</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">72</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Check Delivery Date</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">7/6/2017</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Direct Deposite Date</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">7/17/2017</span>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-md-4">
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Totak Regular Checks</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">$0.00</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Total Net Pay Direct Deposite</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">0</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Total Persoanl in Payroll</label>
-                      <div class="col-md-6 float-left text-right">
-                          <label class="text-right fontnormal" for="">72</label>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Check Delivery Date</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">7/6/2017</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Direct Deposite Date</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">7/17/2017</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Total Persoanl in Payroll</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">72</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Check Delivery Date</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal" for="">7/6/2017</span>
-                      </div>
-                  </div>
-                  <div class="form-group col-md-12 float-left">
-                      <label class="col-md-6 float-left text-left" for="">Direct Deposite Date</label>
-                      <div class="col-md-6 float-left text-right">
-                          <span class="text-right fontnormal " for="">7/17/2017</span>
-                      </div>
-                  </div>
-              </div>
-          </div>
-          <div class="col-md-12 text-right">
-              <button type="button" class="btn btn-secondary mx-2 btn-sm mt-2 mb-2">Make Changes</button>
-              <button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2" >Approve and Submit</button>
-          </div>
-
-      </div>
-  </div>
-  <div class="modal-footer">
-    <button type="button" class="btn btn-secondary" (click)="c('Close click')">Close</button>
-  </div>
-</ng-template>
-
-<button class="btn btn-lg btn-outline-primary" (click)="open(content)">Launch demo modal</button>
-
-
-
-
-TS file
-
-
-
-
-import {Component, ViewEncapsulation} from '@angular/core';
-
-import {NgbModal, ModalDismissReasons} from '@ng-bootstrap/ng-bootstrap';
-
-@Component({
-  selector: 'ngbd-modal-customclass',
-  templateUrl: 'src/modal-customclass.html',
-  encapsulation: ViewEncapsulation.None,
-  styles: [`
-    .dark-modal .modal-content {
-      background-color: white;
-      color: #000;
-    }
-    .dark-modal .close {
-      color: #000;   
-    }
-  `]
-})
-export class NgbdModalCustomclass {
-  closeResult: string;
-  
-  constructor(private modalService: NgbModal) {}
-
-  open(content) {
-    this.modalService.open(content, { windowClass: 'dark-modal' });
-  }
-
-}
-
-CSS
-.modal-dialog {
-   width : 90%;
-   max-width : 100%;
-    margin: 30px auto;
-}
-.ahelp{
-    text-decoration:underline; color :red; font-weight:bold; font-size:12px; display:block;
-    text-align:right;
-}
-.ahide{
-    text-decoration:underline; color :cornflowerblue; font-size:9px; text-align:right;display:block;
-}
-.validatemsg{
-    border:1px solid #e5e5e5; padding:8px; margin:3px;
-}
-.span{
-    display:block;
-}
-
-.px-2 {
-  padding-left: ($spacer-x * .5) !important;
-  padding-right: ($spacer-x * .5) !important;
-}
-.fontnormal{
-    font-size : 13px;
-    font-family:-apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-}
+        </div>
+        <div class="d-flex justify-content-center form-group bg-faded">
+            <span><strong>Pay Detail Contractor</strong></span>
+        </div>
+        <div class="form-group">
+            <table class="table table-striped">
+                <thead>
+                <tr>
+                    <th>#</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Username</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Mark</td>
+                    <td>Mark</td>
+                    <td>Otto</td>
+                    <td>@mdo</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="col-lg-12" form-group>
+            <label>Memo</label>
+            <input type="text" class="form-control col-lg-12">
+        </div>
+        <div class="form-group d-flex justify-content-end style="backgroud-color: lightyellow;">
+            <button type="button" class="btn- btn-secondary mx-2 btn-sm mt-2 mb-2">Make Changes</button>
+            <button type="button" class="btn- btn-secondary mx-2 btn-sm mt-2 mb-2">Approve And submit</button>
+        </div>
+</body>
+<script src="https://code.jquery.com/jquery-3.1.1.slim.min.js" integrity="sha384-A7FZj7v+d/sdmMqp/nOQwliLvUsJfDHW+k9Omg/a/EheAdgtzNs3hpfag6Ed950n" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
+</html>
