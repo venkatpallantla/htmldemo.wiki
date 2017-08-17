@@ -1,196 +1,486 @@
-<ng-template #content let-c="close" let-d="dismiss">
-	<div class="modal-header pt-2 pb-2 pl-1 bg-faded">
-		<h6 class="modal-title">Review and Approve</h6>
-		<button type="button" class="close" aria-label="Close" (click)="d('Cross click')">
-			<span aria-hidden="true">&times;</span>
-		</button>
-	</div>
-	<div class="modal-body">
-		<div class="container-fluid">
-			<div class="row col-md-12">
-				<div class="row col-md-12">
-					<div class="text-left col-md-9">
-						<h3><strong>Review and approve payroll</strong></h3>
-					</div>
-					<div class="text-right col-md-3">
-						<abbr title="help" class="text-danger d-block"><u>Help</u></abbr>
-						<span class="text-primary">Hide Alert</span>
-					</div>
-				</div>
-				<div class="row col-md-12 ml-2" style="border: 1px dotted Red">
-					<span class="col-md-12 glyphicon glyphicon-warning-sign text-left float-left pt-2">validate message</span><br />
-					<span class="col-md-12 text-left float-left pl-5">validate message validate message validate message </span><br />
-					<span class="col-md-12 text-left float-left pl-5 pb-3">validate message validate message validate message validate message</span> <br />
-				</div>
-				<div class="col-md-12 text-right">
-					<button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">View Labor Distribution Report</button>
-					<button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">View Delivery Instructions</button>
-					<button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">View Payroll Register</button>
-					<button type="button" class="btn btn-secondary mx-2 btn-sm mt-2 mb-2">Print Page</button>
-				</div>
-				<div class="col-md-12 my-1 float-left">
-					<span><strong><u>Preview Summary</u></strong></span>
-				</div>
-				<div class="d-flex justify-content-between col-md-12 pxy-1">
-					<div class="d-flex-column col-md-4">
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Pay Frequency</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">Regular (semi Monthly)</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left">
-							<label class="col-md-6 float-left text-left">Check Date</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">07/17/2017</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Pay Period</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">07/17/2017</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left">
-							<label class="col-md-6 float-left text-left">Status</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">Saved</span>
-							</div>
-						</div>
-					</div>
-					<div class="d-flex-column col-md-4">
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Employee Paid</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">Regular pay frequency</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left ">
-							<label class="col-md-6 float-left text-left">Contractor Paid</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">0</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Total Personal in Payroll</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">72</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left">
-							<label class="col-md-6 float-left text-left">Check Delivery Date</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">7/6/2017</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Direct Deposit Date</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">7/6/2017</span>
-							</div>
-						</div>
-					</div>
-					<div class="d-flex-column col-md-4">
-						<div class="col-md-12 float-left text-left">
-							<label class="col-md-6 float-left text-left">Total Regular checks</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">$0.00</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Total Net Pay Direct Deposit</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">0</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left">
-							<label class="col-md-6 float-left text-left">Total Personal in Payroll</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">Regular pay frequency</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Check Dilevery Date </label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">07/17/2017</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left">
-							<label class="col-md-6 float-left text-left">Direct Dilevery Date </label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">Regular pay frequency</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left bg-faded">
-							<label class="col-md-6 float-left text-left">Total Personal in payroll</label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">Regular pay frequency</span>
-							</div>
-						</div>
-						<div class="col-md-12 float-left text-left">
-							<label class="col-md-6 float-left text-left">Check Dilevery Date </label>
-							<div class="col-md-6 float-right text-right">
-								<span class="text-right">Regular pay frequency</span>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-12 f text-right my-1">
-					<button type="button" class="btn btn-secondary mx-2 btn-sm mt-2 mb-2">Make Changes</button>
-					<button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">Approve and Submit</button>
-				</div>
-				<div class="card-block text-center ml-2 mr-3 mb-1 py-2 bg-faded">
-					<span><strong>Pay Detail-Employees </strong></span>
-				</div>
-				<table class="table table-bordered col-md-12 my-1 ml-2">
-					<!-- table class .table-striped -->
-					<thead>
-						<tr>
-							<th class="bg-faded card-text" *ngFor="let tableHeader of tableHeaders">
-								{{tableHeader}}
-							</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td *ngFor="let x of tableData">
-								{{x}}
-							</td>
-						</tr>
-					</tbody>
-				</table>
-				<div class="card-block text-center ml-2 mr-3 mb-1 py-2 bg-faded">
-					<span><strong>Pay Detail-Contrctor</strong></span>
-				</div>
-				<table class="table table-bordered col-md-12 my-1 ml-2">
-					<thead>
-						<tr>
-							<th class="bg-faded" *ngFor="let tableHeader of tableHeaders">
-								{{tableHeader}}
-							</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td *ngFor="let x of tableData">
-								{{x}}
-							</td>
-						</tr>
-					</tbody>
-				</table>
-				<div class="col-md-12 my-1">
-					<label><u>Memo</u></label>
-					<input type="text" class="form-control">
-				</div>
-				<div class="col-md-12 text-right my-1">
-					<button type="button" class="btn btn-secondary mx-2 btn-sm mt-2 mb-2">Make Changes</button>
-					<button type="button" class="btn btn-secondary mr-2 btn-sm mt-2 mb-2">Approve and Submit</button>
-				</div>
-			</div>
-		</div>
-	</div>
-	<div class="modal-footer">
-	</div>
-</ng-template>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js" crossorigin="anonymous"></script>
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 
-<button class="btn btn-default btn-sm" (click)="open(content)">Preview Payroll</button>
+    <!-- Latest compiled and minified JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <style>
+        @media only screen and (max-width: 300px) {
+            .replaced {
+                display: inline-block;
+                width: 250px;
+                white-space: nowrap;
+                overflow: hidden !important;
+                text-overflow: ellipsis;
+            }
+            .replacedspan {
+                display: inline-block;
+                width: 200px;
+                white-space: nowrap;
+                overflow: hidden !important;
+                text-overflow: ellipsis;
+            }
+
+           
+        }
+
+            .fontnormal {
+                font-weight: normal;
+            }
+
+            .previewtable-section tr:nth-of-type(even) {
+                background: #e5e5e5;
+            }
+
+            @media only screen and (max-width :400px){
+
+                .previewtable-section td:nth-of-type(1):before {
+                    content: "Name";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(2):before {
+                    content: "Pay Group/Period";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(3):before {
+                    content: "Hours";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(4):before {
+                    content: "Earnings";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(5):before {
+                    content: "Deductions";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(6):before {
+                    content: "Employee Taxes";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(7):before {
+                    content: "Employer Taxes";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(8):before {
+                    content: "Direct Deposit (net)";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+
+                .previewtable-section td:nth-of-type(9):before {
+                    content: "Checks (net)";
+                    font-weight: bold;
+                    display: inline-block;
+                    width: 50px;
+                    white-space: nowrap;
+                    overflow: hidden !important;
+                    text-overflow: ellipsis;
+                }
+            }
+
+            @media only screen and (max-width: 767px) {
+
+
+                .previewtable-section td {
+                    display: block;
+                    padding-left: 50% !important;
+                    position: relative;
+                    right: 0px;
+                }
+
+
+                    .previewtable-section td:before {
+                        /* Now like a table header */
+                        position: absolute;
+                        /* Top/left values mimic padding */
+                        top: 6px;
+                        left: 6px;
+                        width: 45%;
+                        padding-right: 10px;
+                        white-space: nowrap;
+                    }
+
+
+
+                    .previewtable-section td:nth-of-type(1):before {
+                        content: "Name";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(2):before {
+                        content: "Pay Group/Period";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(3):before {
+                        content: "Hours";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(4):before {
+                        content: "Earnings";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(5):before {
+                        content: "Deductions";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(6):before {
+                        content: "Employee Taxes";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(7):before {
+                        content: "Employer Taxes";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(8):before {
+                        content: "Direct Deposit (net)";
+                        font-weight: bold;
+                    }
+
+                    .previewtable-section td:nth-of-type(9):before {
+                        content: "Checks (net)";
+                        font-weight: bold;
+                    }
+
+
+
+                .previewtable-section th {
+                    display: none;
+                }
+            } 
+    </style>
+</head>
+<body>
+
+
+    <div class="form-horizontal" style="float:left;">
+
+        <div class="row col-sm-12" style="text-align:right; padding:10px;">
+            <div class="form-group">
+                <div class="col-md-10" style="text-align:left;">
+                    <h4 class="replaced">Review and Approve Payroll</h4>
+                </div>
+                <div class="col-md-2">
+                    <a href="#" style="text-decoration:underline; color :red; font-weight:bold; font-size:12px;">Help</a><br />
+                    <a href="#" style="text-decoration:underline; color :cornflowerblue; font-size:9px;">Hide Help</a>
+                </div>
+            </div>
+        </div>
+        <div class="row col-sm-12" style="border:1px solid #e5e5e5; padding:8px; margin:3px;">
+            <span class="replacedspan">validate message</span><br />
+            <span class="replacedspan">validate message dfgdfgdfgdfgdfgdfgdfgdfg fdgdfgd</span><br />
+            <span class="replacedspan">validate message fdgdfgfdgdfgfdgdfgdfgdfgd</span>
+        </div>
+        <div class="row col-sm-12" style="padding:10px; margin:3px; text-align:right;">
+            <button type="button" class="btn btn-default">View Labor Distribution Report</button>
+            <button type="button" class="btn btn-default">View Delivery Instructions</button>
+            <button type="button" class="btn btn-default">View Payroll Register</button>
+            <button type="button" class="btn btn-default">Print Page</button>
+        </div>
+        <div class="row col-sm-12">
+            <div class="col-sm-4">
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Pay Frequency</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">Regular (Semi Monthly)</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Check Date</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/17/2017</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Pay Period</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/1/2017 - 7/14/2017</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Status</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">Saved</label></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Employee Paid</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">72</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Contractors Paid</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">0</label></td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Total Persoanl in Payroll</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">72</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Check Delivery Date</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/17/2017</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Direct Deposite Date</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/17/2017</label></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Total Regular Checks</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">$0.00</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Total Net Pay Direct Deposite</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">0</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Total Persoanl in Payroll</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">72</label></td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Check Delivery Date</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/17/2017</label></td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Direct Deposite Date</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/17/2017</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Total Persoanl in Payroll</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">17</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Check Delivery Date</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/17/2017</label></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="form-group">
+                    <table class="col-md-12">
+                        <tr>
+                            <th scope="col" class="col-md-6">Direct Deposite Date</th>
+                            <td scope="row" class="col-md-6 text-right"><label class="fontnormal" for="">7/17/2017</label></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="row col-sm-12" style="padding:10px; margin:3px; text-align:right;">
+            <button type="button" class="btn btn-default">Make Changes</button>
+            <button type="button" class="btn btn-default">Approve and Submit</button>
+        </div>
+
+    </div>
+
+   <div class="clearfix form-group col-sm-12">
+       <table class="previewtable-section table table-border">
+           <thead>
+               <tr>
+                   <th class="replaced">Name</th>
+                   <th class="replaced">Pay Group/Period</th>
+                   <th class="replaced">Hours</th>
+                   <th class="replaced">Earnings</th>
+                   <th class="replaced">Deductions</th>
+                   <th class="replaced">Employee Taxes</th>
+                   <th class="replaced">Employer Taxes</th>
+                   <th class="replaced">Direct Deplosit  (net)</th>
+                   <th class="replaced">Check (net)</th>
+                  
+               </tr>
+           </thead>
+           <tbody>
+               <tr>
+                   <td>James</td>
+                   <td >Semi Monthly</td>
+                   <td >9.00</td>
+                   <td >$173.00</td>
+                   <td >$58.43</td>
+                   <td >$88.03</td>
+                   <td >$38.47</td>
+                   <td >$58.43</td>
+                   <td >$3.1</td>                   
+               </tr>
+               <tr>
+                   <td >James</td>
+                   <td >Semi Monthly</td>
+                   <td >9.00</td>
+                   <td >$173.00</td>
+                   <td >$58.43</td>
+                   <td >$88.03</td>
+                   <td >$38.47</td>
+                   <td >$58.43</td>
+                   <td >$3.1</td>
+               </tr>
+               <tr>
+                   <td >James</td>
+                   <td >Semi Monthly</td>
+                   <td >9.00</td>
+                   <td >$173.00</td>
+                   <td >$58.43</td>
+                   <td >$88.03</td>
+                   <td >$38.47</td>
+                   <td >$58.43</td>
+                   <td >$3.1</td>
+               </tr>
+               <tr>
+                   <td >James</td>
+                   <td >Semi Monthly</td>
+                   <td >9.00</td>
+                   <td >$173.00</td>
+                   <td >$58.43</td>
+                   <td >$88.03</td>
+                   <td >$38.47</td>
+                   <td >$58.43</td>
+                   <td >$3.1</td>
+               </tr>
+               <tr>
+                   <td >James</td>
+                   <td >Semi Monthly</td>
+                   <td >9.00</td>
+                   <td >$173.00</td>
+                   <td >$58.43</td>
+                   <td >$88.03</td>
+                   <td >$38.47</td>
+                   <td >$58.43</td>
+                   <td >$3.1</td>
+               </tr>
+               <tr>
+                   <td >James</td>
+                   <td >Semi Monthly</td>
+                   <td >9.00</td>
+                   <td >$173.00</td>
+                   <td >$58.43</td>
+                   <td >$88.03</td>
+                   <td >$38.47</td>
+                   <td >$58.43</td>
+                   <td >$3.1</td>
+               </tr>
+           </tbody>
+       </table>
+   
+   
+   
+   </div>
+
+
+
+
+
+</body>
+</html>
